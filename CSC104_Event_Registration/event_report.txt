@@ -1,0 +1,18 @@
+CAMPUS CLUB EVENT REGISTRATION REPORT
+====================================================================
+
+REGISTRATION DETAILS
+--------------------------------------------------------------------
+Contact Name                   Category     Quantity         Charge
+--------------------------------------------------------------------
+Jordan Lee                     student             4 $        20.00
+Morgan Cruz                    guest               2 $        24.00
+Alex Rivera                    employee            3 $        24.00
+Cruz, Taylor                   student             2 $        10.00
+--------------------------------------------------------------------
+
+EVENT SUMMARY
+Registrations   : 4
+Tickets Sold    : 11
+Seats Remaining : 89
+Total Revenue   : $78.00
